@@ -21,5 +21,9 @@ def hello_world():
     connection.close()
     return str(result[0])
 
+@app.route('/hello')
+def hello_world_2():
+    return "<p>Hello world from Flask</p>"
+
 if __name__ == "__main__":
     app.run(host='0.0.0.0')
