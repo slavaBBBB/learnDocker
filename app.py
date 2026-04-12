@@ -25,5 +25,9 @@ def hello_world():
 def hello_world_2():
     return "<p>Hello world from Flask</p>"
 
+@app.route('/auth')
+def auth():
+    return "<h1>Страница авторизации</h1>"
+
 if __name__ == "__main__":
     app.run(host='0.0.0.0')

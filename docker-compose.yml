@@ -1,4 +1,3 @@
-version: '3'
 services:
   db:
     image: mysql:5.7
@@ -10,7 +9,7 @@ services:
       - db_data:/var/lib/mysql
     deploy:
       restart_policy:
-        condition: any
+        condition: on-failure
         delay: 5s
         max_attempts: 3
         window: 120s
